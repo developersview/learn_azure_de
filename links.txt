@@ -1,0 +1,2 @@
+https://www.databricks.com/product/data-lakehouse
+https://www.latentview.com/data-engineering/rethinking-data-management-why-unity-catalog-surpasses-hive-metastore/
